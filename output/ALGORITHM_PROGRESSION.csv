@@ -1,0 +1,3 @@
+Version,Separation Gap,Real Mean,AI Mean,F1 Score (10-fold),Features
+V2 (Baseline),0.651,0.2016,0.8526,0.73,11
+V3 (Enhanced),-5.551115123125783e-17,0.49468803250360355,0.4946880325036035,0.0,20

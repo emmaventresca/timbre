@@ -1,0 +1,28 @@
+artist,track,type,prediction,ai_probability,confidence,voice_match
+Taylor Swift,real_1,Real,,,,
+Taylor Swift,real_2,Real,,,,
+Taylor Swift,real_3,Real,,,,
+Taylor Swift,real_4,Real,,,,
+Taylor Swift,real_5,Real,,,,
+Taylor Swift,real_6,Real,,,,
+Taylor Swift,real_7,Real,,,,
+Taylor Swift,real_8,Real,,,,
+Taylor Swift,01_ai_cover,AI,,,,
+Taylor Swift,02_ai_cover,AI,,,,
+Taylor Swift,03_ai_cover,AI,,,,
+Taylor Swift,04_ai_cover,AI,,,,
+Taylor Swift,05_ai_cover,AI,,,,
+Taylor Swift,06_ai_cover,AI,,,,
+Taylor Swift,07_ai_cover,AI,,,,
+Olivia Rodrigo,Olivia Rodrigo - deja vu (Official Video),Real,,,,
+Olivia Rodrigo,Olivia Rodrigo - drivers license (Official Video),Real,,,,
+Olivia Rodrigo,Olivia Rodrigo - good 4 u (Official Video),Real,,,,
+Olivia Rodrigo,Olivia Rodrigo - traitor (Official Video),Real,,,,
+Olivia Rodrigo,Olivia Rodrigo - vampire (Official Video),Real,Real,0.05066923026065388,0.9493307697393462,0.9916924284981362
+Taylor Swift,01_ai_cover,AI,AI,0.8969673378200986,0.8969673378200986,0.9731593235573731
+Taylor Swift,02_ai_cover,AI,AI,0.7030378743899004,0.7030378743899004,0.9238382838844564
+Taylor Swift,03_ai_cover,AI,AI,0.9313797139633692,0.9313797139633692,0.9061706466150037
+Taylor Swift,04_ai_cover,AI,AI,0.9305839963005944,0.9305839963005944,0.9328606564273674
+Taylor Swift,05_ai_cover,AI,AI,0.6669908345084866,0.6669908345084866,0.9749820985707132
+Taylor Swift,06_ai_cover,AI,AI,0.8517189908405839,0.8517189908405839,0.8685640218259684
+Taylor Swift,07_ai_cover,AI,Real,0.048175273986543955,0.951824726013456,0.9920103226540511

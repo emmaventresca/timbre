@@ -1,0 +1,19 @@
+ENSEMBLE V3 IMPROVEMENT ANALYSIS
+============================================================
+
+Separation Gap: -0.0000 (target: 0.70+)
+Improvement vs V2: -100.0%
+
+New Features Added:
+  • Spectral centroid + bandwidth analysis
+  • Zero-crossing rate patterns (std + mean)
+  • Spectral rolloff
+  • Mel-spectrogram derivatives (delta + delta-delta)
+
+Hyperparameter Tuning:
+  • L1/L2 regularization (C=0.01, l1_ratio=0.7)
+  • ElasticNet penalty for feature selection
+  • 10-fold stratified cross-validation
+
+Total Features: 20
+Feature Names: embedding_mean, embedding_std, vibrato_ratio, fm_std, fm_mean, modulation_regularity, phase_coherence, mag_variation, compression_ratio, noise_ratio, peak_variance, centroid_mean, centroid_std, bandwidth_mean, zcr_std, zcr_mean, rolloff_mean, delta_mean, delta_std, delta_delta_mean
